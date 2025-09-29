@@ -1,0 +1,52 @@
+{
+    "('hành', 'thịt')": {
+        "trứng chiên cà chua": 24.434,
+        "trứng xào thịt": 67.973,
+        "thịt xào cà chua": 46.587
+    },
+    "('hành', 'thịt', 'trứng')": {
+        "thịt xào cà chua": 53.046,
+        "trứng chiên cà chua": 39.06,
+        "trứng xào thịt": 94.827
+    },
+    "('cà chua', 'hành', 'trứng')": {
+        "trứng chiên cà chua": 97.178,
+        "trứng xào thịt": 56.235,
+        "thịt xào cà chua": 61.363
+    },
+    "('hành', 'trứng')": {
+        "trứng chiên cà chua": 67.11,
+        "trứng xào thịt": 42.769,
+        "thịt xào cà chua": 24.987
+    },
+    "('cà chua', 'thịt')": {
+        "trứng chiên cà chua": 9.528,
+        "trứng xào thịt": 69.105,
+        "thịt xào cà chua": 37.515
+    },
+    "('cà chua', 'thịt', 'trứng')": {
+        "thịt xào cà chua": 62.977,
+        "trứng chiên cà chua": 67.063,
+        "trứng xào thịt": 98.838
+    },
+    "('cà chua', 'trứng')": {
+        "trứng xào thịt": 69.279,
+        "trứng chiên cà chua": 0.0,
+        "thịt xào cà chua": 18.724
+    },
+    "('cà chua', 'hành', 'thịt')": {
+        "trứng chiên cà chua": 59.949,
+        "thịt xào cà chua": 100.0,
+        "trứng xào thịt": 63.725
+    },
+    "('cà chua', 'hành')": {
+        "thịt xào cà chua": 18.161,
+        "trứng xào thịt": 22.341,
+        "trứng chiên cà chua": 67.649
+    },
+    "('thịt', 'trứng')": {
+        "trứng chiên cà chua": 19.208,
+        "thịt xào cà chua": 28.24,
+        "trứng xào thịt": 93.913
+    }
+}
